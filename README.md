@@ -14,3 +14,5 @@ Estou em transição para a área de TI, focando em **Análise de Dados** e **Pr
 - 📊 Especialização em análise exploratória de dados.
 - 📦 Escrita de User Stories e gestão de Backlog.
 - 🎓 Estudando metodologias ágeis (Scrum/Kanban).
+
+![Seu Nome de Usuário GitHub stats](https://github-readme-stats.vercel.app/api?username=antoniomoraisdados&show_icons=true&theme=radical)
