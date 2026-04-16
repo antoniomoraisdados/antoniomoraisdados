@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Antonio Morais! 👋
 
-<!--
-**antoniomoraisdados/antoniomoraisdados** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+Estou em transição para a área de TI, focando em **Análise de Dados** e **Product Ownership**. Acredito que decisões baseadas em dados são o coração de produtos de sucesso.
 
-Here are some ideas to get you started:
+## 🛠️ Ferramentas e Tecnologias
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-000000?style=for-the-badge&logo=scrumalliance&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Meu Foco Atual
+- 📊 Especialização em análise exploratória de dados.
+- 📦 Escrita de User Stories e gestão de Backlog.
+- 🎓 Estudando metodologias ágeis (Scrum/Kanban).
